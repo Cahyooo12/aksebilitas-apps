@@ -1,0 +1,14 @@
+Placeholder — letakkan file audio narasi (.mp3 / .wav) di folder ini.
+
+Contoh konvensi penamaan:
+  home_welcome.mp3
+  module_1_intro.mp3
+  module_1_section_1.mp3
+  simulation_level1_scene_1.mp3
+  simulation_level1_choice_A.mp3
+  simulation_level1_choice_B.mp3
+
+Semua file audio harus didaftarkan di pubspec.yaml:
+  flutter:
+    assets:
+      - assets/audio/

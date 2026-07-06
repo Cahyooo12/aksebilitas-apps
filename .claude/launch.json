@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "gempavox-web",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-Command",
+        "Set-Location 'C:\\aksebilitas apps\\gempavox'; flutter run -d chrome --web-port 5588"
+      ],
+      "port": 5588
+    }
+  ]
+}
